@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9nyjPRcq7fo=",
+  "success": true,
+  "projectFilePath": "C:\\Dev\\Visual Basic\\ProyectodeNavegador\\ProyectodeNavegador.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Raymelg\\.nuget\\packages\\microsoft.web.webview2\\1.0.3595.46\\microsoft.web.webview2.1.0.3595.46.nupkg.sha512"
+  ],
+  "logs": []
+}

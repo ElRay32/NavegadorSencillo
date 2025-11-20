@@ -1,0 +1,11 @@
+2025/11/20-11:46:53.777 12e0c Reusing MANIFEST C:\Dev\Visual Basic\ProyectodeNavegador\bin\Debug\net8.0-windows\ProyectodeNavegador.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2025/11/20-11:46:53.787 12e0c Recovering log #8
+2025/11/20-11:46:53.791 12e0c Reusing old log C:\Dev\Visual Basic\ProyectodeNavegador\bin\Debug\net8.0-windows\ProyectodeNavegador.exe.WebView2\EBWebView\Default\Local Storage\leveldb/000008.log 
+2025/11/20-11:47:36.780 12e0c Level-0 table #11: started
+2025/11/20-11:47:36.784 12e0c Level-0 table #11: 63900 bytes OK
+2025/11/20-11:47:36.788 12e0c Delete type=0 #8
+2025/11/20-11:48:30.091 12e0c Level-0 table #13: started
+2025/11/20-11:48:30.108 12e0c Level-0 table #13: 137819 bytes OK
+2025/11/20-11:48:30.114 12e0c Delete type=0 #10
+2025/11/20-11:51:09.988 12e0c Level-0 table #15: started
+2025/11/20-11:51:10.001 12e0c Level-0 table #15: 83272 bytes OK
