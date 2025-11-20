@@ -1,0 +1,2 @@
+# NavegadorSencillo
+Navegador Sencillo - CromeFake
